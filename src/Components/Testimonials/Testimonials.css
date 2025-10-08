@@ -1,0 +1,128 @@
+/* Testimonials Section */
+.testimonials{
+  background: #f9f9f9;
+  padding: 80px 20px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Slider wrapper ensures slides are centered */
+.slick-slider {
+  width: 70%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual Testimonial Card */
+.testimonial-card {
+  background: #f3d8c4;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 300px; 
+  box-sizing: border-box;
+}
+
+/* Card hover effect */
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+/* Testimonial Image */
+.testimonial-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #e78133;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 14px;
+  flex-grow: 1; /* allows text to fill height so cards are equal */
+}
+
+/* Name and Role */
+.testimonial-name {
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 3px;
+  font-size: 15px;
+}
+
+.testimonial-role {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Profile container (image + info) */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Slick slider adjustments */
+.slick-slide {
+  display: flex !important;
+  justify-content: center;
+  align-items: stretch; /* ensures cards have same height */
+  height: auto;
+  box-sizing: border-box;
+}
+
+/* Dots */
+.slick-dots li button:before {
+  color: #00c853;
+}
+
+/* Arrows */
+.slick-arrow {
+  z-index: 2;
+  background: #e78133;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.slick-arrow:hover {
+  opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .testimonial-card {
+    min-width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials {
+    padding: 60px 10px;
+  }
+}

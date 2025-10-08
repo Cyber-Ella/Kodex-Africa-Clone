@@ -1,0 +1,42 @@
+.learn-more-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 2rem;
+  color: #dddddd;
+}
+
+.learn-more {
+  background: #f3d8c4;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  height: 300px;
+  border-radius: 12px;
+  flex-basis: 30%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.learn-more h3{
+    font-weight: 600;
+    color: rgb(80, 79, 79);
+    margin-bottom: 10px;
+}
+.learn-more p{
+    font-size: 14px;
+    color: #1f1f1f;
+}
+.learn-more:hover {
+  transform: translateX(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  
+}
+
+@media(max-width: 800px){
+  .learn-more-container{
+    display: flex;
+    flex-direction: column;
+  }
+}

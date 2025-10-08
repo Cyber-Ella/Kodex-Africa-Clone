@@ -1,0 +1,55 @@
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,10,0.7), rgba(0, 0, 10, 0.7)), url('first_slide.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+/*.slide1{
+    background: linear-gradient(rgba(0,0,10,0.7), rgba(0, 0, 10, 0.7)), url('first_slide.png');
+        background-size: cover;
+    background-position: center;
+}
+.slide2{
+    background: linear-gradient(rgba(0,0,10,0.7), rgba(0, 0, 10, 0.7)), url('second_slide.png');
+        background-size: cover;
+    background-position: center;
+}
+.slide3{
+    background: linear-gradient(rgba(0,0,10,0.7), rgba(0, 0, 10, 0.7)), url('Third_slide.png');
+        background-size: cover;
+    background-position: center;
+
+}
+.slide4{
+    background: linear-gradient(rgba(0,0,10,0.7), rgba(0, 0, 10, 0.7)), url('forth_slide.png');
+        background-size: cover;
+    background-position: center;
+
+}*/
+.hero-text{
+   text-align: center;
+    max-width: 1000px;
+}
+.hero-text h1{
+    font-size:60px;
+    font-weight: 600;
+    white-space: no-wrap;
+}
+.hero-text p{
+    max-width: 700px;
+    margin: 10px auto 20px;
+    line-height: 1.4;
+}
+@media(max-width: 800px){
+    .hero-text h1{
+    font-size:30px;
+    font-weight: 600;
+    white-space: no-wrap;
+}
+}

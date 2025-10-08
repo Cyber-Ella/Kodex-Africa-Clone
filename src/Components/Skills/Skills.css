@@ -1,0 +1,80 @@
+.skill{
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+     transition: transform 0.1s ease-in-out;
+
+}
+.skill:hover {
+  transform: translateX(-8px);
+  
+}
+
+.skill-text{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    flex-basis: 50%;
+}
+.skill-img{
+    flex-basis: 40%;
+}
+.skill-img img{
+    width: 100%;
+}
+.skill-text span{
+    color: #e78133;
+}
+.skill-text h1{
+    font-size: 44px;
+    line-height: 50px;
+    color: #2e2d2d;
+}
+.skill-text p{
+    color: #6b6868;
+    line-height: 30px;
+    word-spacing: 5px;
+}
+.skill button{
+    width: 30%;
+    font-weight: 600;
+    font-size: 16px;
+}
+.skill-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  background: linear-gradient(5deg, #ff6600, #000);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+@media(max-width:800px){
+    .skill{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .skill-text h1{
+        font-size: 30px;
+    }
+    .skill-title{
+        font-size: 30px;
+    }
+    .skill-img{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .skill-img img{
+        width: 80%;
+}
+.skill button{
+    width: 40%;
+    font-weight: 600;
+    font-size: 16px;
+}
+}

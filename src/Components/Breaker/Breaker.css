@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff; /* page stays white */
+  color: #000;
+}
+
+.content {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.content:hover {
+  transform: translateX(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  
+}
+
+
+/* Black Hero Section (includes text + cards) */
+.hero-section {
+  background-color: #000; /* black background */
+  color: #fff;            /* white text */
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: row-reverse;
+  transition: transform 0.1s ease;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.breaker-hero {
+  margin: 0 auto 50px auto;
+  flex-basis: 50%;
+}
+.subtitle {
+  color: #e78133;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+.breaker-title {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.highlight {
+  color:#e78133;
+}
+.description {
+  margin-top: 20px;
+  color: #9b9999;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Vision & Mission Cards */
+.breaker-cards {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-basis: 40%;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 12px rgba(26, 25, 25, 0.3); /* card background overrides black */
+  color: #333131;
+  transition: transform 0.3s ease;
+
+}
+
+
+/* Tilted + staggered effect */
+.vision {
+  background: #ffd8a8;
+  transform: rotate(-8deg) translateY(-20px);
+}
+.vision p, .mission p{
+  font-size: 12px;
+}
+.vision h2, .mission h2{
+  font-size: 15px;
+}
+.mission {
+  background: #f5f5f5;
+  margin-left: 50px;
+  margin-top: -10px;
+  transform: rotate(10deg) translateY(20px);
+}
+@media(max-width: 800px){
+  .hero-section{
+    flex-direction: column;
+  }
+  .mission {
+  margin-left: 20px;
+  margin-top: -40px;
+  transform: rotate(8deg) translateY(20px);
+}
+  .vision {
+     margin-left: 20px;
+  margin-top: -10px;
+  transform: rotate(-5deg) translateY(-20px);
+  }
+  .breaker-title {
+  font-size: 30px;
+}
+}
